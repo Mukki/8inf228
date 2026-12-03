@@ -202,10 +202,20 @@ root/
 └── src/
 ```
 
-### 7.2 Sur Moodle
+### 7.2 Par courriel
 
-Une seule remise par équipe : l'**URL** v5 ; les **comptes de correction** (propriétaire, un gérant par café, barista), uniquement ici ; le nom de votre étiquette `v5.x.y`.
+Une seule remise par équipe, avec :
 
-### 7.3 Après la correction
+    l'URL de votre application ;
+    les comptes de correction : identifiants et mots de passe ;
+    un lien vers vos vidéos de preuves ;
+    le nom de votre étiquette v5.x.y.
+
+### 7.3 L'étiquette
+
+git tag -a v5.0.0 -m "Devoir 5"
+git push origin v5.0.0
+
+### 7.4 Après la correction
 
 Gardez l'application en ligne **jusqu'à l'annonce de la fin de la correction**. Ensuite, démantelez **tout** — les deux instances, l'équilibreur, la base RDS **et ses instantanés**, les IP élastiques — en suivant votre propre procédure.
